@@ -1,0 +1,32 @@
+fastapi
+uvicorn
+streamlit
+sentence-transformers
+faiss-cpu
+langchain
+pydantic
+python-multipart
+PyPDF2
+transformers
+torch
+numpy
+pandas
+requests
+python-dotenv
+PyYAML
+python-docx
+openai
+
+# Phase 1: Improvements - Advanced PDF Parsing
+pdfplumber>=0.10.0
+PyMuPDF>=1.23.0
+
+# Phase 1: Improvements - Advanced Chunking
+langchain-text-splitters>=0.0.1
+
+# Phase 1: Improvements - History & Analytics
+sqlalchemy>=2.0.0
+
+# Additional utilities for enhanced RAG
+tqdm>=4.65.0
+scikit-learn>=1.3.0
